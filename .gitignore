@@ -2,4 +2,9 @@ all_env.md
 enviroments.md
 tmp.json
 .old_docs
+.env
+.env.*
+!.env.example
+CLAUDE.local.md
+.claude/settings.local.json
 docs_agent

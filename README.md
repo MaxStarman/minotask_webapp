@@ -41,3 +41,4 @@ minotask_webapp/
 
 - The top-level README stays intentionally high-level because this repository is public.
 - More detailed setup and workflow notes live inside the individual app folders.
+- The components are Git submodules. In an authorized checkout, start with [workspace instructions](AGENTS.md) for shared development guidance.
